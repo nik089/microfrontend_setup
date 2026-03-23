@@ -1,0 +1,241 @@
+
+
+body {
+	margin: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f3f4f6;
+}
+
+.hero {
+	background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+	min-height: 420px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+	position: relative;
+}
+.hero::after {
+	content: '';
+	position: absolute;
+	top: 0; left: 0; right: 0; bottom: 0;
+	background: rgba(30, 41, 59, 0.5);
+}
+.hero-content {
+	position: relative;
+	z-index: 1;
+	text-align: center;
+}
+.hero h1 {
+	font-size: 3rem;
+	margin-bottom: 16px;
+}
+.hero p {
+	font-size: 1.3rem;
+	margin-bottom: 24px;
+}
+.hero-btn {
+	background: #10b981;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 14px 32px;
+	font-size: 1.2rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.hero-btn:hover {
+	background: #059669;
+}
+
+.blogs {
+	padding: 48px 0;
+	background: #a7f3d0;
+}
+.blogs-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+	gap: 32px;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+.blog-card {
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+.blog-card:hover {
+	transform: translateY(-8px) scale(1.03);
+	box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+.blog-image {
+	width: 100%;
+	height: 220px;
+	object-fit: cover;
+	border-radius: 12px;
+	margin-bottom: 18px;
+}
+.blog-title {
+	font-size: 2rem;
+	font-weight: bold;
+	margin-bottom: 8px;
+	color: #10b981;
+}
+.blog-meta {
+	font-size: 0.95rem;
+	color: #64748b;
+	margin-bottom: 16px;
+}
+.blog-description {
+	font-size: 1.1rem;
+	color: #334155;
+	margin-bottom: 18px;
+}
+.blog-readmore {
+	background: #10b981;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 10px 24px;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.blog-readmore:hover {
+	background: #059669;
+}
+
+.features {
+	background: #fff;
+	padding: 48px 0;
+	text-align: center;
+}
+.features-list {
+	display: flex;
+	justify-content: center;
+	gap: 48px;
+	margin-top: 32px;
+}
+.feature {
+	background: #f3f4f6;
+	border-radius: 12px;
+	padding: 32px;
+	width: 260px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.feature img {
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	margin-bottom: 18px;
+}
+.feature h3 {
+	font-size: 1.3rem;
+	color: #10b981;
+	margin-bottom: 8px;
+}
+.feature p {
+	color: #334155;
+}
+
+.testimonials {
+	background: #a7f3d0;
+	padding: 48px 0;
+	text-align: center;
+}
+.testimonials-list {
+	display: flex;
+	justify-content: center;
+	gap: 48px;
+	margin-top: 32px;
+}
+.testimonial {
+	background: #fff;
+	border-radius: 12px;
+	padding: 32px;
+	width: 320px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.testimonial img {
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	margin-bottom: 18px;
+}
+.testimonial blockquote {
+	font-size: 1.1rem;
+	color: #334155;
+	margin-bottom: 12px;
+}
+.testimonial cite {
+	color: #64748b;
+}
+
+.newsletter {
+	background: #fff;
+	padding: 48px 0;
+	text-align: center;
+}
+.newsletter form {
+	margin-top: 24px;
+	display: flex;
+	justify-content: center;
+	gap: 12px;
+}
+.newsletter input[type="email"] {
+	padding: 12px 18px;
+	border-radius: 8px;
+	border: 1px solid #cbd5e1;
+	font-size: 1rem;
+	width: 260px;
+}
+.newsletter button {
+	background: #10b981;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 12px 32px;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.newsletter button:hover {
+	background: #059669;
+}
+
+.footer {
+	background: #334155;
+	color: #fff;
+	padding: 32px 0;
+}
+.footer-content {
+	max-width: 1200px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.footer nav {
+	margin-top: 16px;
+}
+.footer nav a {
+	color: #fff;
+	margin: 0 12px;
+	text-decoration: none;
+	font-size: 1rem;
+	transition: color 0.2s;
+}
+.footer nav a:hover {
+	color: #10b981;
+}
